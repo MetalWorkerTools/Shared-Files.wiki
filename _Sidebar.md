@@ -1,1 +1,1 @@
-[Hypocycloid gear box] https://github.com/MetalWorkerTools/Shared-Files/wiki/Cycloidal-Gearbox
+[Hypocycloid gear box] (https://github.com/MetalWorkerTools/Shared-Files/wiki/Cycloidal-Gearbox)
