@@ -1,1 +1,1 @@
-I use a [Tool post drill](https://github.com/MetalWorkerTools/Shared-Files/tree/main/ToolPostDrill) on my lathe to drill axial and radial patters. The design is shared in this repository. A video showing the use and how it is made will follow.
+I use a [Tool post drill](https://github.com/MetalWorkerTools/Shared-Files/tree/main/ToolPostDrill) on my lathe to drill axial and radial patters. The design is shared in this repository. This [video](https://youtu.be/4ORT8C6zR_g) is showing how it performs, the design and some alternatives.
